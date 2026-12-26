@@ -1,0 +1,2 @@
+import os; d = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output'); os.makedirs(d, exist_ok=True); s = "Blame the dog. There is no dog. That is how empty it has gotten in here."; print(s); open(os.path.join(d, "entry.txt"), "w").write(s)
+# end
